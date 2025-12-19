@@ -1,0 +1,44 @@
+video{
+    height: auto;
+    width: 500px;
+    border: 5 solid black;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.9);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+body{
+    background-color: papayawhip;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+ul{
+    color: red;
+    margin-bottom: 10px;
+    list-style-type: circle;
+    list-style-position: inside;
+    text-align: center;
+}
+ol{
+    color: red;
+    margin: 10px;
+    list-style-type: lower-roman;
+    list-style-position: inside;
+    text-align: center;
+}
+a{
+    color: rgb(2, 14, 250);
+    text-decoration: none;
+}
+a:hover{
+    font-weight: bold;
+    color: red;
+}
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+    margin-left: auto;
+    margin-right: auto;
+}
